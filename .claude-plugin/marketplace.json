@@ -1,0 +1,11 @@
+{
+  "name": "lean-context",
+  "owner": { "name": "Prajwal Sinha" },
+  "plugins": [
+    {
+      "name": "lean-context",
+      "source": "./",
+      "description": "Code intelligence for agents, sized to a token budget"
+    }
+  ]
+}
